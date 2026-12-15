@@ -14,6 +14,8 @@ def mul(a, b):
 
 
 def divide(a, b):
+    if b == 0:
+        raise ValueError("division by zero: divisor must not be zero")
     return a / b
 
 
